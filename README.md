@@ -10,7 +10,7 @@ Uses Spring Boot 3.5.10 and Embabel 0.3.3.
 
 Illustrates:
 
-- THow the Embabel agent framework makes it easy to consume and expose MCP tools.
+- How the Embabel agent framework makes it easy to consume and expose MCP tools.
 - Embabel goal can be exposed as an MCP tool. 
 - Embabel agent processes can be long-running, such a tool can request user input during its execution, creating a stateful interaction during one or more conversations.
 
