@@ -10,10 +10,10 @@
         <relativePath/> <!-- Lookup parent from repository -->
     </parent>
     <groupId>com.embabel.template</groupId>
-    <artifactId>ProjectName</artifactId>
+    <artifactId>mcp-hitl</artifactId>
     <version>0.1.0-SNAPSHOT</version>
     <packaging>jar</packaging>
-    <name>My first agent</name>
+    <name>MCP Server with Human in the loop</name>
     <description>Generated agent project</description>
 
     <properties>
@@ -27,6 +27,12 @@
         <dependency>
             <groupId>com.embabel.agent</groupId>
             <artifactId>embabel-agent-starter</artifactId>
+            <version>${embabel-agent.version}</version>
+        </dependency>
+        <!-- Core Embabel MCP Server Starter -->
+        <dependency>
+            <groupId>com.embabel.agent</groupId>
+            <artifactId>embabel-agent-starter-mcpserver</artifactId>
             <version>${embabel-agent.version}</version>
         </dependency>
 
@@ -95,25 +101,24 @@
         </profile>
     </profiles>
 
-    <!-- Uncomment these lines to enable Embabel repositories and use snapshots -->
-    <!--    <repositories>-->
-    <!--        <repository>-->
-    <!--            <id>embabel-releases</id>-->
-    <!--            <url>https://repo.embabel.com/artifactory/libs-release</url>-->
-    <!--            <snapshots>-->
-    <!--                <enabled>false</enabled>-->
-    <!--            </snapshots>-->
-    <!--        </repository>-->
-    <!--        <repository>-->
-    <!--            <id>embabel-snapshots</id>-->
-    <!--            <url>https://repo.embabel.com/artifactory/libs-snapshot</url>-->
-    <!--            <releases>-->
-    <!--                <enabled>false</enabled>-->
-    <!--            </releases>-->
-    <!--            <snapshots>-->
-    <!--                <enabled>true</enabled>-->
-    <!--            </snapshots>-->
-    <!--        </repository>-->
-    <!--    </repositories>-->
+    <repositories>
+        <repository>
+            <id>embabel-releases</id>
+            <url>https://repo.embabel.com/artifactory/libs-release</url>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+        </repository>
+        <repository>
+            <id>embabel-snapshots</id>
+            <url>https://repo.embabel.com/artifactory/libs-snapshot</url>
+            <releases>
+                <enabled>false</enabled>
+            </releases>
+            <snapshots>
+                <enabled>true</enabled>
+            </snapshots>
+        </repository>
+    </repositories>
 
 </project>
